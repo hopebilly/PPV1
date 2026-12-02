@@ -485,7 +485,7 @@ export const DirectorateOrgChart: FC<IDirectorateOrgChartprops> = (props) => {
         const nodeId = data.EmpO365Email;
         //const nodeLevel = data.levelOffset && data.levelOffset > 0 ? data.level + data.levelOffset : data.level;
         const nodeLevel = (data.level ?? 0) + (data.levelOffset ?? 0);
-        const acronym = data.KeyStaff ? "KEY" : data.DirectorateHead ? "ELT" : "";
+        const acronym = data.KeyStaff ? "KEY" : data.DirectorateHead ? "SLT" : "";
 
         /*const jobTitle = data.JobTitle || "";
         const isLongJobTitle = jobTitle.length > 25; 
